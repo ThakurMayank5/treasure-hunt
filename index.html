@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Welcome Page</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #0078D7, #00B294);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+        
+        .container {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+            margin-bottom: 2rem;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .product-link {
+            display: inline-block;
+            margin: 2rem 0;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        
+        .product-link:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+        }
+        
+        .product-image {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+        
+        .footer {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 15px;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+        }
+        
+        .footer a {
+            color: transparent;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .footer:hover a {
+            color: white;
+        }
+        
+        .footer:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 id="welcome-title">Welcome!</h1>
+        
+        <a href="https://www.microsoft.com/en-us/microsoft-365" class="product-link" target="_blank">
+            <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=300&h=200&fit=crop&crop=center" 
+                 alt="Microsoft Office 365" 
+                 class="product-image">
+        </a>
+        
+        <p style="font-size: 1.2rem; opacity: 0.9;">
+            Click the image above to explore Microsoft 365
+        </p>
+    </div>
+    
+    <div class="footer">
+        <a href="https://www.microsoft.com" target="_blank">Visit Microsoft</a>
+    </div>
+
+    <script>
+        window.addEventListener('load', function() {
+            const teamName = 'S. Invaders';
+            document.getElementById('welcome-title').innerHTML = `Welcome, <strong>${teamName}</strong>!`;
+            
+            console.log("Congrats, you're closer to the password! 🚀");
+        });
+    </script>
+</body>
+</html>
